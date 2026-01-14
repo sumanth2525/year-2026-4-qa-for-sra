@@ -1,0 +1,32 @@
+{
+  "name": "productivity-tracker-qa",
+  "version": "1.0.0",
+  "description": "Automation test suite for Productivity Tracker application",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "test:health": "playwright test tests/health",
+    "test:finance": "playwright test tests/finance",
+    "test:dashboard": "playwright test tests/dashboard",
+    "test:notes": "playwright test tests/notes",
+    "test:investment": "playwright test tests/investment",
+    "test:password": "playwright test tests/password",
+    "test:navigation": "playwright test tests/navigation"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "automation",
+    "e2e"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
+
